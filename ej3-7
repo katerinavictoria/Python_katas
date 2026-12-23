@@ -1,0 +1,96 @@
+# %%
+#3. Escribe una función que tome una lista de palabras y una palabra objetivo como parámetros. La función debe devolver una lista con todas las palabras de la lista original que contengan la palabra objetivo.
+
+def filtrar_palabras(palabras: list[str], objetivo: str) -> list[str]:
+    objetivo_limpio = objetivo.lower()
+    coincidencias = []
+
+    for palabra in palabras:
+        if objetivo_limpio in palabra.lower():
+            coincidencias.append(palabra)
+
+    return coincidencias
+
+
+lista = ["Programar", "Python", "GRAMO", "programacion", "Casa"]
+resultado = filtrar_palabras(lista, "GrAm")
+print(resultado)
+
+
+# %%
+# 4. Genera una función que calcule la diferencia entre los valores de dos listas. Usa la función map()
+
+def calcular_diferencia(lista1: list, lista2: list) -> list:    
+    if len(lista1) != len(lista2):
+        raise ValueError("Las listas deben tener la misma longitud.")
+
+    return list(map(lambda x, y: x - y, lista1, lista2))
+
+# %%
+a = [10, 20, 30,9]
+b = [3, 5, 10,9]
+
+print(calcular_diferencia(a, b))
+
+
+# %%
+c = [10, 20, 30]
+d = [3, 10, 5,15]
+
+# %%
+print(calcular_diferencia(c, d))
+
+# %%
+# 5. Ecribe una función que tome una lista de números como parámetro y un valor opcional nota_aprobado, que por defecto es cinco; La función debe calcular la media de los números en la lista y determinar si la media es mayor o igual
+# media >= 5 "aprobado", de lo contrario, será "suspenso". La función debe devolver una tupla que contenga la media y el estado.
+
+
+def evaluar_media(numeros: list[float], nota_aprobado: float = 5) -> tuple[float, str]:
+    if not numeros:
+        raise ValueError("La lista de números no puede estar vacía.")
+
+    media = sum(numeros) / len(numeros)
+    estado = "aprobado" if media >= nota_aprobado else "suspenso"
+    return (media, estado)
+
+
+# Ejemplos de uso
+print(evaluar_media([6, 7, 4, 5.7]))               
+print(evaluar_media([3, 4.8, 5, 4.2]))               
+
+# %%
+
+# Función para calcular el factorial de un número entero no negativo.
+
+def factorial(n: int) -> int:
+    if not isinstance(n, int) or isinstance(n, bool) or n < 0:
+        raise ValueError("El número debe ser un entero mayor o igual que 0.")
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+
+# %%
+print(factorial(4))
+print(factorial(3))
+print(factorial(2))
+print(factorial(1))
+print(factorial(0))
+
+# %%
+# 7. Genera una función que convierta una lista de tuplas a una lista de strings. Usa la función map()
+
+def tuplas_a_strings(lista_tuplas: list[tuple]) -> list[str]:
+    return list(map(lambda tupla: ' '.join(map(str, tupla)), lista_tuplas))
+
+# %%
+lista_compras = [("manzanas", 2), ("naranjas", 3), ("plátanos", 5)]
+type(lista_compras)  # <class 'list'
+resultado_strings = tuplas_a_strings(lista_compras)
+print(resultado_strings)  
+
+# %%
+type(lista_compras)
+
+type(lista_compras[0])
+
+
