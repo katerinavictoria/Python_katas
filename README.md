@@ -21,3 +21,34 @@ una tupla que contenga la media y el estado. Dificultar asegurarse de incluir no
 Ejercicio 6. Escribe una función que calcule el factorial de un número de manera recursiva. Dificultad recordar qué es un factorial y definir que no sea negativo para que tenga un fin. Recursivo es cuenta atrás.
    
 Ejercicio 7. Genera una función que convierta una lista de tuplas a una lista de strings. Usa la función map()
+
+8. Escribe un programa que pida al usuario dos números e intente dividirlos. Si el usuario ingresa un valor no numérico
+o intenta dividir por cero, maneja esas excepciones de manera adecuada. Asegúrate de mostrar un mensaje
+indicando si la división fue exitosa o no.
+
+9. Escribe una función que tome una lista de nombres de mascotas como parámetro y devuelva una nueva lista
+excluyendo ciertas mascotas prohibidas en España. La lista de mascotas a excluir es ["Mapache", "Tigre",
+"Serpiente Pitón", "Cocodrilo", "Oso"].Usa la función filter()
+
+
+
+10. Escribe una función que reciba una lista de números y calcule su promedio. Si la lista está vacía, lanza una
+excepción personalizada y maneja el error adecuadamente.
+
+
+11. Escribe un programa que pida al usuario que introduzca su edad. Si el usuario ingresa un valor no numérico o un
+valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones
+adecuadamente.
+
+
+12. Genera una función que al recibir una frase devuelva una lista con la longitud de cada palabra. Usa la función map()
+
+13. Genera una función la cual, para un conjunto de caracteres, devuelva una lista de tuplas con cada letra en mayúsculas y minúsculas. Las letras no pueden estar repetidas .Usa la función map()
+
+14. Crea una función que retorne las palabras de una lista de palabras que comience con una letra en especifico. Usa la
+función filter()
+
+15.Crea una función lambda que sume 3 a cada número de una lista dada.
+
+16. Escribe una función que tome una cadena de texto y un número entero n como parámetros y devuelva una lista de
+todas las palabras que sean más largas que n. Usa la función filter()
