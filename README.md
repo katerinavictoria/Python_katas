@@ -37,18 +37,56 @@ excepción personalizada y maneja el error adecuadamente.
 
 
 11. Escribe un programa que pida al usuario que introduzca su edad. Si el usuario ingresa un valor no numérico o un
-valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones
-adecuadamente.
+valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones adecuadamente.
 
 
 12. Genera una función que al recibir una frase devuelva una lista con la longitud de cada palabra. Usa la función map()
 
+    frase.split(): separa la frase por espacios y, además, limpia espacios dobles o al inicio/final (si la frase está vacía o solo tiene espacios, devuelve []).
+
+map(len, ...): aplica la función integrada len a cada palabra sin necesidad de escribir un lambda.
+
+list(...): materializa el iterador que devuelve map() en una lista de enteros.
+
+Detalle a tener en cuenta
+Signos de puntuación: split() no quita comas ni puntos, así que en "hola, mundo" contará 5 para "hola," (con la coma incluida). Si necesitas ignorar puntuación, habría que limpiar cada palabra antes (por ejemplo, con .strip(".,!?;:")).
+
 13. Genera una función la cual, para un conjunto de caracteres, devuelva una lista de tuplas con cada letra en mayúsculas y minúsculas. Las letras no pueden estar repetidas .Usa la función map()
+
+(c.lower() for c in caracteres) unifica 'A' y 'a' antes de deduplicar.
+
+Filtra letras y quita repetidos: filter(...) descarta espacios, números o símbolos, y dict.fromkeys(...) elimina duplicados manteniendo el orden de aparición.
+
+Construye las tuplas con map(): map(lambda letra: (letra.upper(), letra.lower()), letras_unicas) genera la lista final de tuplas.
 
 14. Crea una función que retorne las palabras de una lista de palabras que comience con una letra en especifico. Usa la
 función filter()
+
+Convertir letra y palabra a minúsculas evita que se pierdan palabras como "Mango" o "MANDARINA".
+
+Guardia para letra vacía: si letra es "", devuelve [] en lugar de coincidir con todo.
+
+Uso de filter y comprobar con isinstance(palabra, str) evita un AttributeError si la lista llega a tener algún elemento que no sea texto.
 
 15.Crea una función lambda que sume 3 a cada número de una lista dada.
 
 16. Escribe una función que tome una cadena de texto y un número entero n como parámetros y devuelva una lista de
 todas las palabras que sean más largas que n. Usa la función filter()
+
+
+17. Crea una función que tome una lista de dígitos y devuelva el número correspondiente. Por ejemplo, [5,7,2] corresponde al número quinientos setenta y dos (572). Usa la función reduce()
+
+18. Escribe un programa en Python que cree una lista de diccionarios que contenga información de estudiantes
+(nombre, edad, calificación) y use la función filter para extraer a los estudiantes con una calificación mayor o igual a. Usa la función filter()
+
+19. Crea una función lambda que filtre los números impares de una lista dada.
+
+20. Para una lista con elementos tipo integer y string obtén una nueva lista sólo con los valores int. Usa la función
+filter()
+
+21. Crea una función que calcule el cubo de un número dado mediante una función lambda
+
+22. Dada una lista numérica, obtén el producto total de los valores de dicha lista.Usa la función reduce() .
+23. Concatena una lista de palabras.Usa la función reduce() .
+24. Calcula la diferencia total en los valores de una lista. Usa la función reduce() .
+25. Crea una función que cuente el número de caracteres en una cadena de texto dada
