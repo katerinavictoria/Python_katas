@@ -86,7 +86,37 @@ filter()
 
 21. Crea una función que calcule el cubo de un número dado mediante una función lambda
 
-22. Dada una lista numérica, obtén el producto total de los valores de dicha lista.Usa la función reduce() .
+22. Dada una lista numérica, obtén el producto total de los valores de dicha lista.Usa la función reduce()
+
+    
 23. Concatena una lista de palabras.Usa la función reduce() .
+
 24. Calcula la diferencia total en los valores de una lista. Usa la función reduce() .
+
 25. Crea una función que cuente el número de caracteres en una cadena de texto dada
+
+26. Crea una función lambda que calcule el resto de la división entre dos números dados.
+
+27. Crea una función que calcule el promedio de una lista de números.
+
+28.Crea una función que busque y devuelva el primer elemento duplicado en una lista dada.
+
+    
+29. Crea una función que convierta una variable en una cadena de texto y enmascare todos los caracteres con el
+carácter '#', excepto los últimos cuatro. Conversión con str(valor): permite pasar números, tuplas o cualquier objeto sin que falle el slicing 
+
+Cadenas cortas (len(texto) <= 4): si tiene 4 caracteres o menos, se devuelve tal cual para no inventar # extra ni perder dígitos.
+
+Slicing seguro: texto[-4:] toma los últimos 4 caracteres, y caracter * (len(texto) - 4) rellena el resto.
+
+
+30. Crea una función que determine si dos palabras son anagramas, es decir, si están formadas por las mismas letras
+pero en diferente orden.
+
+
+31. Crea una función que solicite al usuario ingresar una lista de nombres y luego solicite un nombre para buscar en
+esa lista. Si el nombre está en la lista, se imprime un mensaje indicando que fue encontrado, de lo contrario, se
+lanza una excepción.
+
+
+32. Crea una función que tome 
